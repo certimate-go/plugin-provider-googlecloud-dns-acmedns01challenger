@@ -1,0 +1,18 @@
+{
+  "access_provider_type": "googlecloud",
+  "binary": "googlecloud-dns.exe",
+  "capability": "dns",
+  "description": "DNS-01 via Google Cloud DNS.",
+  "display_name_key": "plugin.googlecloud-dns.name",
+  "icon": "google.svg",
+  "min_core_version": "",
+  "protocol_version": 4,
+  "provider_type": "googlecloud-dns",
+  "provider_aliases": [
+    "googlecloud"
+  ],
+  "usages": [
+    "dns"
+  ],
+  "version": "0.2.3"
+}
