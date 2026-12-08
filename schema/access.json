@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "googlecloud",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "projectId",
+        "valueType": "text",
+        "labelKey": "plugin.googlecloud-dns.access.projectId.label",
+        "placeholderKey": "plugin.googlecloud-dns.access.projectId.placeholder",
+        "tooltipKey": "plugin.googlecloud-dns.access.projectId.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "required": true
+      },
+      {
+        "name": "serviceAccountKey",
+        "valueType": "fileText",
+        "labelKey": "plugin.googlecloud-dns.access.serviceAccountKey.label",
+        "placeholderKey": "plugin.googlecloud-dns.access.serviceAccountKey.placeholder",
+        "tooltipKey": "plugin.googlecloud-dns.access.serviceAccountKey.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "secret": true,
+        "required": true,
+        "validateWhen": [
+          {
+            "field": "serviceAccountKey",
+            "op": "notIn",
+            "values": [],
+            "validator": "json_object"
+          }
+        ]
+      }
+    ]
+  }
+}

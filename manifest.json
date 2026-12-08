@@ -12,7 +12,7 @@
     "googlecloud"
   ],
   "usages": [
-    "dns"
+    "dns", "hosting"
   ],
-  "version": "0.2.3"
+  "version": "0.2.4"
 }

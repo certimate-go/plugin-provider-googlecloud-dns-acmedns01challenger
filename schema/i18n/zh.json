@@ -1,4 +1,11 @@
 {
   "plugin.googlecloud-dns.name": "Google Cloud - DNS",
-  "plugin.googlecloud-dns.description": "通过 Google Cloud DNS 完成 DNS-01 验证。"
+  "plugin.googlecloud-dns.description": "通过 Google Cloud DNS 完成 DNS-01 验证。",
+  "plugin.googlecloud-dns.access.name": "GCP（Google Cloud Platform）",
+  "plugin.googlecloud-dns.access.projectId.label": "GCP 项目 ID",
+  "plugin.googlecloud-dns.access.projectId.placeholder": "请输入 GCP 项目 ID",
+  "plugin.googlecloud-dns.access.projectId.tooltip": "这是什么？请参阅 <a href=\"https://docs.cloud.google.com/resource-manager/docs/creating-managing-projects?hl=zh-cn\" target=\"_blank\">https://docs.cloud.google.com/resource-manager/docs/creating-managing-projects</a>",
+  "plugin.googlecloud-dns.access.serviceAccountKey.label": "GCP 服务账号密钥",
+  "plugin.googlecloud-dns.access.serviceAccountKey.placeholder": "请输入 GCP 服务账号密钥\r\n\r\n{\r\n  \"name\": \"projects/PROJECT_ID/serviceAccounts/SERVICE_ACCOUNT_EMAIL/keys/KEY_ID\",\r\n  \"privateKeyType\": \"TYPE_GOOGLE_CREDENTIALS_FILE\",\r\n  \"privateKeyData\": \"ENCODED_PRIVATE_KEY\",\r\n  \"validAfterTime\": \"DATE\",\r\n  \"validBeforeTime\": \"DATE\",\r\n  \"keyAlgorithm\": \"KEY_ALG_RSA_2048\"\r\n}",
+  "plugin.googlecloud-dns.access.serviceAccountKey.tooltip": "这是什么？请参阅 <a href=\"https://docs.cloud.google.com/iam/docs/keys-create-delete?hl=zh-cn\" target=\"_blank\">https://docs.cloud.google.com/iam/docs/keys-create-delete</a>"
 }
