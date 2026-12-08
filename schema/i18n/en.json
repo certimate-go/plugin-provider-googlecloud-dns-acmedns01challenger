@@ -1,4 +1,11 @@
 {
   "plugin.googlecloud-dns.name": "Google Cloud - DNS",
-  "plugin.googlecloud-dns.description": "DNS-01 via Google Cloud DNS."
+  "plugin.googlecloud-dns.description": "DNS-01 via Google Cloud DNS.",
+  "plugin.googlecloud-dns.access.name": "GCP (Google Cloud Platform)",
+  "plugin.googlecloud-dns.access.projectId.label": "GCP project ID",
+  "plugin.googlecloud-dns.access.projectId.placeholder": "Please enter GCP project ID\r\n\r\n{\r\n  \"name\": \"projects/PROJECT_ID/serviceAccounts/SERVICE_ACCOUNT_EMAIL/keys/KEY_ID\",\r\n  \"privateKeyType\": \"TYPE_GOOGLE_CREDENTIALS_FILE\",\r\n  \"privateKeyData\": \"ENCODED_PRIVATE_KEY\",\r\n  \"validAfterTime\": \"DATE\",\r\n  \"validBeforeTime\": \"DATE\",\r\n  \"keyAlgorithm\": \"KEY_ALG_RSA_2048\"\r\n}",
+  "plugin.googlecloud-dns.access.projectId.tooltip": "For more information, see <a href=\"https://docs.cloud.google.com/resource-manager/docs/creating-managing-projects\" target=\"_blank\">https://docs.cloud.google.com/resource-manager/docs/creating-managing-projects</a>",
+  "plugin.googlecloud-dns.access.serviceAccountKey.label": "GCP service account key",
+  "plugin.googlecloud-dns.access.serviceAccountKey.placeholder": "Please enter GCP service account key",
+  "plugin.googlecloud-dns.access.serviceAccountKey.tooltip": "For more information, see <a href=\"https://docs.cloud.google.com/iam/docs/keys-create-delete\" target=\"_blank\">https://docs.cloud.google.com/iam/docs/keys-create-delete</a>"
 }
